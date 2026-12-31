@@ -1,0 +1,19 @@
+[functions.serpapi-flights]
+verify_jwt = false
+entrypoint = "./functions/serpapi-flights/index.ts"
+
+[functions.send-booking-email]
+verify_jwt = true
+entrypoint = "./functions/send-booking-email/index.ts"
+
+[functions.check-price-alerts]
+verify_jwt = true
+entrypoint = "./functions/check-price-alerts/index.ts"
+
+[functions.opensky-live]
+verify_jwt = false
+entrypoint = "./functions/opensky-live/index.ts"
+
+[functions.ensure-flight]
+verify_jwt = true
+entrypoint = "./functions/ensure-flight/index.ts"

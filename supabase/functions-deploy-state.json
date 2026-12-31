@@ -1,0 +1,25 @@
+{
+  "projectId": "72771757",
+  "functions": {
+    "check-price-alerts": {
+      "hasChanged": false,
+      "hash": "f4b4353b8c8ee08b17d5d27eef0c61544527e77794996259c2a7f0ece34189a7"
+    },
+    "ensure-flight": {
+      "hasChanged": false,
+      "hash": "813950db0af8aef6af25d99508cfc22fd0e7cea6428be1fc5a245a65bb0a4f42"
+    },
+    "opensky-live": {
+      "hasChanged": false,
+      "hash": "f7767e7528fb894ec7aa6f7b525741659fe3306051b25ea24603b8a4d268b9c0"
+    },
+    "send-booking-email": {
+      "hasChanged": false,
+      "hash": "824e2691fc10a313dafdfe00f2c3b9195e0e37ff4c5a549c6b1c372ed43d720c"
+    },
+    "serpapi-flights": {
+      "hasChanged": false,
+      "hash": "937eb0c194bca790cf3d26612dab14087a4a85c90f3954d9c6db64fc00f6af16"
+    }
+  }
+}
